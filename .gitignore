@@ -1,0 +1,23 @@
+# Saídas e arquivos do VASP (grandes ou licenciados)
+POTCAR
+WAVECAR
+CHG
+CHGCAR
+LOCPOT
+OUTCAR
+vasprun.xml
+PROCAR
+DOSCAR
+EIGENVAL
+XDATCAR
+OSZICAR
+IBZKPT
+PCDAT
+REPORT
+# Pastas de sítios geradas pelo script
+[0-9][0-9][0-9]_*/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
